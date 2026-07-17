@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "name": "firstaid-os",
+  "description": "Project workspace settings for FirstAid-OS - CommandCode workflow",
+  "workspace": {
+    "root": "../../",
+    "packages": [
+      "backend",
+      "frontend"
+    ]
+  },
+  "skills": {
+    "enabled": true,
+    "rulesFile": "./skills/skill-rules.json",
+    "autoActivate": true
+  },
+  "agents": {
+    "enabled": true,
+    "registryFile": "./agents/agent-registry.json",
+    "defaultAgent": "project-coordinator"
+  },
+  "prompts": {
+    "directories": [
+      "./prompts",
+      "./prompts/dev",
+      "./prompts/git",
+      "./prompts/project",
+      "./prompts/design",
+      "./prompts/qa",
+      "./prompts/agent",
+      "./prompts/utils"
+    ],
+    "defaultPrompt": "feature-spec"
+  },
+  "guides": {
+    "directories": [
+      "./guides",
+      "./backend/guides",
+      "./frontend/guides",
+      "./base/guides"
+    ]
+  },
+  "docs": {
+    "directories": [
+      "./base/docs",
+      "./base/docs/checklists",
+      "./base/docs/guides"
+    ]
+  },
+  "schemas": {
+    "directory": "./base/schemas",
+    "files": []
+  },
+  "preferences": {
+    "codeStyle": "minimal-changes",
+    "testBeforeCommit": true,
+    "followExistingPatterns": true,
+    "documentationOnChange": true,
+    "useConventionalCommits": true,
+    "autoRunTypeCheck": true,
+    "autoRunLint": true
+  }
+}
